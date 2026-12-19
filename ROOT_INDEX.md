@@ -18,8 +18,8 @@ A labeled inventory of the top-level files and folders, grouped by purpose. Entr
 - [buildpack.yml](./buildpack.yml) — Cloud Foundry buildpack configuration.
 - [manifest.yml](./manifest.yml) — Cloud Foundry application deployment settings.
 - [mime.types](./mime.types) — MIME type mappings for served files.
-- [nginx.conf](./nginx.conf) — Nginx server configuration.
 - [newrelic.yml](./newrelic.yml) — New Relic monitoring configuration.
+- [nginx.conf](./nginx.conf) — Nginx server configuration.
 
 ## Code quality and tests
 
