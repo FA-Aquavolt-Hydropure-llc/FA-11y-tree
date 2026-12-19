@@ -59,6 +59,7 @@ A labeled inventory of the top-level files and folders, grouped by purpose. Entr
 - [docs/](./docs/) — Project documentation.
 - [LICENSE.md](./LICENSE.md) — License terms.
 - [README.md](./README.md) — Repository overview and system profile.
+- [SECURITY.md](./SECURITY.md) — Security policy and vulnerability reporting guidance.
 
 ## Dependencies and build scripts
 
