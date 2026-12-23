@@ -120,38 +120,12 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              West Julianabury
+              Portland
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
             >
-              19%
-            </div>
-          </div>
-          <div
-            class="chart__bar-chart__item__bar-wrapper grid-row"
-          >
-            <div
-              class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
-              style="width: 19%;"
-            />
-          </div>
-        </div>
-        <div
-          class="chart__bar-chart__item margin-bottom-2"
-        >
-          <div
-            class="chart__bar-chart__item__label-wrapper grid-row"
-          >
-            <div
-              class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
-            >
-              Palm Bay
-            </div>
-            <div
-              class="chart__bar-chart__item__value grid-col-auto text--align-right"
-            >
-              18.3%
+              18.2%
             </div>
           </div>
           <div
@@ -172,7 +146,33 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              New Penelopeport
+              Denver
+            </div>
+            <div
+              class="chart__bar-chart__item__value grid-col-auto text--align-right"
+            >
+              16.4%
+            </div>
+          </div>
+          <div
+            class="chart__bar-chart__item__bar-wrapper grid-row"
+          >
+            <div
+              class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
+              style="width: 16%;"
+            />
+          </div>
+        </div>
+        <div
+          class="chart__bar-chart__item margin-bottom-2"
+        >
+          <div
+            class="chart__bar-chart__item__label-wrapper grid-row"
+          >
+            <div
+              class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
+            >
+              Boston
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
@@ -185,7 +185,7 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
           >
             <div
               class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
-              style="width: 14%;"
+              style="width: 15%;"
             />
           </div>
         </div>
@@ -198,12 +198,12 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              New Alejandrachester
+              Austin
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
             >
-              11.8%
+              12.7%
             </div>
           </div>
           <div
@@ -211,7 +211,7 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
           >
             <div
               class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
-              style="width: 12%;"
+              style="width: 13%;"
             />
           </div>
         </div>
@@ -224,33 +224,7 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              Fort Althea
-            </div>
-            <div
-              class="chart__bar-chart__item__value grid-col-auto text--align-right"
-            >
-              11.2%
-            </div>
-          </div>
-          <div
-            class="chart__bar-chart__item__bar-wrapper grid-row"
-          >
-            <div
-              class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
-              style="width: 11%;"
-            />
-          </div>
-        </div>
-        <div
-          class="chart__bar-chart__item margin-bottom-2"
-        >
-          <div
-            class="chart__bar-chart__item__label-wrapper grid-row"
-          >
-            <div
-              class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
-            >
-              Rodriguezshire
+              Seattle
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
@@ -276,12 +250,64 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              Felixtown
+              Los Angeles
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
             >
-              5%
+              9.1%
+            </div>
+          </div>
+          <div
+            class="chart__bar-chart__item__bar-wrapper grid-row"
+          >
+            <div
+              class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
+              style="width: 9%;"
+            />
+          </div>
+        </div>
+        <div
+          class="chart__bar-chart__item margin-bottom-2"
+        >
+          <div
+            class="chart__bar-chart__item__label-wrapper grid-row"
+          >
+            <div
+              class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
+            >
+              Chicago
+            </div>
+            <div
+              class="chart__bar-chart__item__value grid-col-auto text--align-right"
+            >
+              7.3%
+            </div>
+          </div>
+          <div
+            class="chart__bar-chart__item__bar-wrapper grid-row"
+          >
+            <div
+              class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
+              style="width: 7%;"
+            />
+          </div>
+        </div>
+        <div
+          class="chart__bar-chart__item margin-bottom-2"
+        >
+          <div
+            class="chart__bar-chart__item__label-wrapper grid-row"
+          >
+            <div
+              class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
+            >
+              San Francisco
+            </div>
+            <div
+              class="chart__bar-chart__item__value grid-col-auto text--align-right"
+            >
+              5.5%
             </div>
           </div>
           <div
@@ -302,38 +328,12 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              Alexanebury
+              New York
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
             >
-              4.6%
-            </div>
-          </div>
-          <div
-            class="chart__bar-chart__item__bar-wrapper grid-row"
-          >
-            <div
-              class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
-              style="width: 5%;"
-            />
-          </div>
-        </div>
-        <div
-          class="chart__bar-chart__item margin-bottom-2"
-        >
-          <div
-            class="chart__bar-chart__item__label-wrapper grid-row"
-          >
-            <div
-              class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
-            >
-              Erynfort
-            </div>
-            <div
-              class="chart__bar-chart__item__value grid-col-auto text--align-right"
-            >
-              3.7%
+              3.6%
             </div>
           </div>
           <div
@@ -354,12 +354,12 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
             <div
               class="chart__bar-chart__item__label dark-gray text--overflow-ellipsis grid-col-fill padding-right-1"
             >
-              Lake Taya
+              Washington
             </div>
             <div
               class="chart__bar-chart__item__value grid-col-auto text--align-right"
             >
-              1.2%
+              1.8%
             </div>
           </div>
           <div
@@ -367,7 +367,7 @@ exports[`TopCities when data is loaded renders a component with data loaded 1`] 
           >
             <div
               class="chart__bar-chart__item__bar bg-palette-color-5 margin-top-0 grid-col-12"
-              style="width: 1%;"
+              style="width: 2%;"
             />
           </div>
         </div>

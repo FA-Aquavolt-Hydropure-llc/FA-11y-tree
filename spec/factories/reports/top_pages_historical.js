@@ -1,19 +1,12 @@
 import { Factory } from "fishery";
-import { faker } from "@faker-js/faker";
 import ReportFactory from "../report";
 
 const topPagesHistoricalReportDataItemFactory = Factory.define(
   ({ sequence }) => {
-    // ensure we get a new value for faker calls on each build of the factory.
-    faker.seed(global.faker_seed + sequence);
-    const item = {
-      domain: faker.internet
-        .url({ appendSlash: false })
-        .replace("https://", ""),
-      visits: faker.number.int({ max: 1000000 }),
+    return {
+      domain: `example-${sequence}.gov`,
+      visits: sequence * 10000,
     };
-    faker.seed(global.faker_seed);
-    return item;
   },
 );
 

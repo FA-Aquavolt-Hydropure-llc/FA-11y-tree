@@ -1,16 +1,24 @@
 import { Factory } from "fishery";
-import { faker } from "@faker-js/faker";
 import ReportFactory from "../report";
 
+const cities = [
+  "Washington",
+  "New York",
+  "San Francisco",
+  "Chicago",
+  "Los Angeles",
+  "Seattle",
+  "Austin",
+  "Boston",
+  "Denver",
+  "Portland",
+];
+
 const CitiesReportDataItemFactory = Factory.define(({ sequence }) => {
-  // ensure we get a new value for faker calls on each build of the factory.
-  faker.seed(global.faker_seed + sequence);
-  const item = {
-    city: faker.location.city(),
-    activeUsers: faker.number.int({ max: 1000000 }),
+  return {
+    city: cities[(sequence - 1) % cities.length],
+    activeUsers: sequence * 1000,
   };
-  faker.seed(global.faker_seed);
-  return item;
 });
 
 const CitiesReportFactory = ReportFactory.params({

@@ -1,10 +1,4 @@
-import { faker } from "@faker-js/faker";
 import "@testing-library/jest-dom";
-
-global.faker_seed = 123456;
-
-// Set a seed so that faker generated data is consistent for snapshot tests
-faker.seed(global.faker_seed);
 
 global.IS_REACT_ACT_ENVIRONMENT = true;
 

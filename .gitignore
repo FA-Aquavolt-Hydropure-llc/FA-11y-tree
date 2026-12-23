@@ -1,23 +1,21 @@
-.*.sw?
+# Local environment and secrets
 .env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.*.sw?
 .DS_Store
+
+# Dependencies, caches, coverage, and generated build output
 *.log
-./*.json
-./*.json~
-./*.csv
-.sass-cache
-Guardfile
-_site
-./*.js
-/*.gz
-/*.map
-/work
-/dist
-/node_modules
-/assets
+/node_modules/
+/_site/
+/.sass-cache/
+/.jekyll-cache/
+/.nyc_output/
+/coverage/
+/assets/
+/dist/
 /css/*.css
 /css/*.css.map
-/check
-.jekyll-cache
-.nyc_output
-coverage

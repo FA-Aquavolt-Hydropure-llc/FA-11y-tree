@@ -1,0 +1,9 @@
+# Keep fork ownership and project attribution under Fabian's review.
+/FORK.md @fabianathayde751-del
+/README.md @fabianathayde751-del
+/.gitignore @fabianathayde751-del
+/.github/CODEOWNERS @fabianathayde751-del
+/.about.yml @fabianathayde751-del
+/system-security-plan.yml @fabianathayde751-del
+/docs/maintenance.md @fabianathayde751-del
+/docs/procedures.md @fabianathayde751-del
