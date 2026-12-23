@@ -1,19 +1,34 @@
 import { Factory } from "fishery";
-import { faker } from "@faker-js/faker";
 import ReportFactory from "../report";
 
+const countries = [
+  "United States",
+  "Canada",
+  "Mexico",
+  "United Kingdom",
+  "France",
+  "Germany",
+  "Japan",
+  "Australia",
+  "India",
+  "Brazil",
+  "South Korea",
+  "Spain",
+  "Italy",
+  "Netherlands",
+  "Sweden",
+  "Norway",
+  "Argentina",
+  "South Africa",
+  "New Zealand",
+  "Singapore",
+];
+
 const CountriesReportDataItemFactory = Factory.define(({ sequence }) => {
-  // ensure we get a new value for faker calls on each build of the factory.
-  faker.seed(global.faker_seed + sequence);
-  const item = {
-    country: faker.location.country(),
-    activeUsers: faker.number.int({ max: 10000 }),
+  return {
+    country: countries[(sequence - 1) % countries.length],
+    activeUsers: sequence * 100,
   };
-  if (item.country == "United States of America") {
-    item.country = "United States";
-  }
-  faker.seed(global.faker_seed);
-  return item;
 });
 
 const CountriesReportFactory = ReportFactory.params({

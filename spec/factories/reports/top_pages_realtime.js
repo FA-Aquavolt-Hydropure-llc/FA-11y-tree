@@ -1,16 +1,11 @@
 import { Factory } from "fishery";
-import { faker } from "@faker-js/faker";
 import ReportFactory from "../report";
 
 const topPagesRealtimeReportDataItemFactory = Factory.define(({ sequence }) => {
-  // ensure we get a new value for faker calls on each build of the factory.
-  faker.seed(global.faker_seed + sequence);
-  const item = {
-    page_title: faker.company.buzzPhrase(),
-    activeUsers: faker.number.int({ max: 100000 }),
+  return {
+    page_title: `Page ${sequence}`,
+    activeUsers: sequence * 1000,
   };
-  faker.seed(global.faker_seed);
-  return item;
 });
 
 const TopPagesRealtimeReportFactory = ReportFactory.params({

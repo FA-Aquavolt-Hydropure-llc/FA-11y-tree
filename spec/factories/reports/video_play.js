@@ -1,18 +1,13 @@
 import { Factory } from "fishery";
-import { faker } from "@faker-js/faker";
 import ReportFactory from "../report";
 
 const videoPlayReportDataItemFactory = Factory.define(({ sequence }) => {
-  // ensure we get a new value for faker calls on each build of the factory.
-  faker.seed(global.faker_seed + sequence);
-  const item = {
+  return {
     event_label: "video_start",
-    video_title: faker.company.buzzPhrase(),
-    video_url: faker.internet.url({ appendSlash: false }),
-    total_events: faker.number.int({ max: 10000 }),
+    video_title: `Video ${sequence}`,
+    video_url: `https://example.com/videos/${sequence}`,
+    total_events: sequence * 100,
   };
-  faker.seed(global.faker_seed);
-  return item;
 });
 
 const DownloadReportFactory = ReportFactory.params({
